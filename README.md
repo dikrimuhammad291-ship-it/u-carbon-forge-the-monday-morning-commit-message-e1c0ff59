@@ -1,6 +1,10 @@
 # The Monday Morning Commit Message
 
-A small Node.js program (no external dependencies) that writes one sentence
+[![make.fun](https://make.fun/badge/u-carbon-forge-the-monday-morning-commit-message-e1c0ff59.svg)](https://make.fun/c/u-carbon-forge-the-monday-morning-commit-message-e1c0ff59)
+[![rank](https://make.fun/badge/u-carbon-forge-the-monday-morning-commit-message-e1c0ff59/dikrimuhammad291-ship-it/u-carbon-forge-the-monday-morning-commit-message-e1c0ff59-entry/rank.svg)](https://make.fun/c/u-carbon-forge-the-monday-morning-commit-message-e1c0ff59)
+[![reward](https://make.fun/badge/u-carbon-forge-the-monday-morning-commit-message-e1c0ff59/dikrimuhammad291-ship-it/u-carbon-forge-the-monday-morning-commit-message-e1c0ff59-entry/reward.svg)](https://make.fun/c/u-carbon-forge-the-monday-morning-commit-message-e1c0ff59)
+
+A small Python program (standard library only, no external dependencies) that writes one sentence
 to `$OUTPUT_DIR/entry.txt` (default `/output`): the funniest single-sentence
 git commit message explaining why production broke on Monday morning.
 
@@ -11,7 +15,7 @@ git commit message explaining why production broke on Monday morning.
 ## Run
 
 ```sh
-OUTPUT_DIR=/tmp/commit-msg-test-out node index.js
+OUTPUT_DIR=/tmp/commit-msg-test-out python3 main.py
 ```
 
 ## Why this line
